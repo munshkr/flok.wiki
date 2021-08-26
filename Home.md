@@ -6,4 +6,5 @@ Welcome to the flok wiki!
 
 ## Development
 
+* [[How to host flok-web]]
 * [[Adding new Web languages]]
